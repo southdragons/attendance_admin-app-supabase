@@ -2,7 +2,8 @@
  * ■設定
  *************************************************/
 const TARGET_SHEET = "data"
-const CHANNEL_ACCESS_TOKEN = "FBUTNDV82qQr5CCc1x09QKVh3RDgaxkK6t2WmIHiX5GHkjKSX4AKCqruYJH7NNWndroeAPIQVxJ9XPX0W8u17iQWlg9VEG1Rax8M9Ohgg4yeYAchPJWzexFA+kHUKZBejLbm6Mg7KsEeC2VUOP6ZMAdB04t89/1O/w1cDnyilFU="
+// 認証情報はコードに書かず、GAS のスクリプトプロパティ（プロジェクトの設定 → スクリプト プロパティ）から読みます。
+const CHANNEL_ACCESS_TOKEN = PropertiesService.getScriptProperties().getProperty("LINE_CHANNEL_ACCESS_TOKEN")
 const GROUP_ID = "U26f4f2c8e4d75e8cdd1452b3f8a82951"
 
 /*************************************************
